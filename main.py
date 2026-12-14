@@ -8,6 +8,9 @@ import os
 
 LINE = "I typed 'I'm fine' and my assistant quietly ordered soup and cancelled my 9am."
 
+# The joke: the assistant reads between the lines better than most people,
+# and acts on it without being asked — care as a punchline.
+
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
